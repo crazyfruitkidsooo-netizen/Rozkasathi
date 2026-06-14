@@ -1,0 +1,6 @@
+{
+  "name": "LedgerPro Offline",
+  "description": "Ultra-fast offline-first expense, income, and customer credit ledger built for modern business operators, freelancers, and household budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
